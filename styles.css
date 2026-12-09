@@ -130,9 +130,9 @@ a { color: inherit; }
   display: flex;
   align-items: center;
   padding: 5rem 0 7rem;
-  /* Photo goes in images/hero.jpg — the gradient shows until it's added */
+  /* Photo: images/hero.jpg. Phones get an even wash so text stays readable over the house. */
   background:
-    linear-gradient(100deg, rgba(15, 49, 58, 0.9) 0%, rgba(15, 49, 58, 0.6) 45%, rgba(15, 49, 58, 0.05) 80%),
+    linear-gradient(rgba(15, 49, 58, 0.78), rgba(15, 49, 58, 0.7)),
     url("images/hero.jpg") 62% center / cover no-repeat,
     linear-gradient(135deg, var(--lagoon) 0%, #145a5e 55%, var(--seafoam) 100%);
   overflow: hidden;
@@ -206,6 +206,41 @@ a { color: inherit; }
 }
 .video iframe { width: 100%; height: 100%; border: 0; }
 
+/* "Coming soon" card shown until the real video is added */
+.video--soon {
+  background:
+    linear-gradient(rgba(15, 49, 58, 0.78), rgba(15, 49, 58, 0.88)),
+    url("images/hero.jpg") center / cover no-repeat,
+    var(--lagoon);
+}
+.video__poster {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--white);
+  padding: 1.5rem;
+}
+.video__play {
+  width: 4.5rem; height: 4.5rem;
+  border-radius: 50%;
+  background: var(--seafoam);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem;
+  padding-left: 0.3rem;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 0 0 10px rgba(23, 154, 139, 0.25);
+}
+.video__title { font-family: var(--font-display); font-size: 1.35rem; font-weight: 600; }
+.video__sub   { color: rgba(255, 255, 255, 0.8); font-size: 0.95rem; margin-top: 0.4rem; }
+.video--soon { aspect-ratio: auto; min-height: 17rem; }
+@media (min-width: 640px) {
+  .video--soon  { aspect-ratio: 16 / 9; min-height: 0; }
+  .video__title { font-size: 1.8rem; }
+}
+
 /* ---------- Before & After ---------- */
 .ba { display: grid; gap: 1.5rem; margin-top: 3rem; align-items: stretch; }
 
@@ -259,12 +294,12 @@ a { color: inherit; }
 }
 .tabs {
   display: flex;
-  overflow-x: auto;
+  flex-wrap: wrap;
   border-bottom: 1px solid var(--line);
   background: var(--shell);
 }
 .tab {
-  flex: 1 0 auto;
+  flex: 1 0 50%;   /* 2 x 2 grid of tabs on phones */
   background: none;
   border: 0;
   border-bottom: 3px solid transparent;
@@ -512,6 +547,7 @@ a { color: inherit; }
   .title          { font-size: 2.6rem; }
   .hero__title    { font-size: 3.75rem; }
   .cards          { grid-template-columns: repeat(2, 1fr); }
+  .tab            { flex: 1 0 auto; }
   .calc           { padding: 3rem; }
   .calc__result   { grid-template-columns: repeat(3, 1fr); }
   .promise        { font-size: 2rem; }
@@ -522,6 +558,13 @@ a { color: inherit; }
 }
 
 @media (min-width: 900px) {
+  .hero {
+    /* Wider screens: dark on the text side, clear on the house side */
+    background:
+      linear-gradient(100deg, rgba(15, 49, 58, 0.9) 0%, rgba(15, 49, 58, 0.6) 45%, rgba(15, 49, 58, 0.05) 80%),
+      url("images/hero.jpg") 62% center / cover no-repeat,
+      var(--lagoon);
+  }
   .hero__title    { font-size: 4.5rem; }
   .ba             { grid-template-columns: 1fr auto 1.35fr; }
   .ba__arrow svg  { transform: none; }
