@@ -1,0 +1,272 @@
+/* ==========================================================
+   KT Digital — site styles
+   ========================================================== */
+
+/* ---------- Brand colors (change them here, they update everywhere) ---------- */
+:root {
+  --lagoon:  #0F313A; /* Deep Lagoon Teal    – primary background */
+  --white:   #FFFFFF; /* Crisp White         – headlines, logo, cards */
+  --seafoam: #179A8B; /* Tropical Seafoam    – buttons, links, callout borders */
+  --sand:    #D6C3B1; /* Warm Sand Driftwood – dividers, subheadings, secondary icons */
+
+  --divider: rgba(214, 195, 177, 0.2);
+  --panel:   rgba(255, 255, 255, 0.03);
+  --radius:  0.75rem;
+  --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--lagoon);
+  color: var(--white);
+  font-family: var(--font);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+main { flex-grow: 1; }
+
+h1, h2, h3, p { margin: 0; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+strong { color: var(--white); }
+
+.accent { color: var(--seafoam); }
+
+/* ---------- Top banner ---------- */
+.topbar {
+  background: var(--seafoam);
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.625rem 1rem;
+}
+
+/* ---------- Layout ---------- */
+.container        { max-width: 64rem; margin: 0 auto; padding: 3.5rem 1rem; }
+.container--hero  { max-width: 56rem; padding: 2.5rem 1rem 3.5rem; text-align: center; }
+.container--narrow{ max-width: 48rem; text-align: center; }
+
+.band          { border-top: 1px solid var(--divider); }
+.band--alt     { background: var(--panel); }
+.band--cta     { background: rgba(23, 154, 139, 0.1); }
+
+/* ---------- Logo ---------- */
+.logo        { height: 5rem;   margin: 0 auto 1.5rem; }
+.logo--sm    { height: 4rem;   margin-bottom: 1.25rem; }
+.logo--xs    { height: 3.5rem; margin-bottom: 2rem; }
+
+/* ---------- Type ---------- */
+.headline {
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  margin-bottom: 1rem;
+}
+
+.lead {
+  color: var(--sand);
+  font-size: 1rem;
+  line-height: 1.625;
+  max-width: 42rem;
+  margin: 0 auto 2rem;
+}
+.lead--small { font-size: 0.875rem; }
+.lead__note  { display: block; margin-top: 0.5rem; color: rgba(255,255,255,0.9); font-weight: 600; }
+
+.eyebrow {
+  color: var(--seafoam);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+.center { text-align: center; }
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+}
+.section-title--big    { margin-bottom: 1rem; }
+.section-title--spaced { margin-bottom: 2.5rem; }
+
+.section-intro {
+  color: var(--sand);
+  max-width: 42rem;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+}
+
+.body-text { color: var(--sand); line-height: 1.625; }
+
+/* ---------- Video & calendar embeds ---------- */
+.video {
+  width: 100%;
+  max-width: 48rem;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto 2.5rem;
+  background: #000;
+  border: 2px solid rgba(23, 154, 139, 0.4);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+.video iframe { width: 100%; height: 100%; border: 0; }
+
+.calendar {
+  max-width: 48rem;
+  margin: 0 auto;
+  background: var(--white);
+  border: 2px solid rgba(23, 154, 139, 0.4);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+.calendar iframe { display: block; width: 100%; height: 650px; border: 0; }
+
+/* ---------- Buttons ---------- */
+.cta { max-width: 36rem; margin: 0 auto; }
+
+.btn {
+  display: block;
+  width: 100%;
+  background: var(--seafoam);
+  color: var(--white);
+  font-size: 1.125rem;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+  padding: 1rem 2rem;
+  border-radius: var(--radius);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.25);
+  transition: filter 0.15s ease;
+}
+.btn:hover, .btn:focus-visible { filter: brightness(0.9); }
+
+.note {
+  color: rgba(214, 195, 177, 0.8);
+  font-size: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+/* ---------- Service cards ---------- */
+.cards { display: grid; gap: 1.25rem; }
+
+.card {
+  background: var(--lagoon);
+  border: 1px solid rgba(23, 154, 139, 0.3);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+.card h3 { font-size: 1.125rem; font-weight: 700; margin-bottom: 0.5rem; }
+.card p  { color: var(--sand); font-size: 0.875rem; line-height: 1.625; }
+
+/* ---------- How it works ---------- */
+.steps { display: grid; gap: 2rem; text-align: center; }
+
+.step-num {
+  width: 3rem;
+  height: 3rem;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: var(--seafoam);
+  font-size: 1.25rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.step h3 { font-size: 1.125rem; font-weight: 700; margin-bottom: 0.5rem; }
+.step p  { color: var(--sand); font-size: 0.875rem; line-height: 1.625; }
+
+/* ---------- Why KT Digital ---------- */
+.split { display: grid; gap: 2.5rem; align-items: center; }
+
+.checklist { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+.checklist li { display: flex; gap: 0.75rem; }
+.checklist span { color: var(--sand); }
+.checklist svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+  color: var(--seafoam);
+}
+
+/* ---------- Booking page ---------- */
+.back { margin-top: 1.5rem; }
+.back a { color: var(--sand); font-size: 0.875rem; }
+.back a:hover { color: var(--white); }
+
+/* ---------- Legal page ---------- */
+.legal-page { padding: 3rem 1rem; }
+
+.legal-card {
+  max-width: 48rem;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  color: var(--sand);
+  font-size: 0.875rem;
+  line-height: 1.625;
+  display: grid;
+  gap: 1.5rem;
+}
+.legal-card h1 { color: var(--white); font-size: 1.5rem; font-weight: 700; }
+.legal-card h2 { color: var(--white); font-size: 1rem; font-weight: 600; margin-bottom: 0.25rem; }
+.legal-card .back-home { color: var(--seafoam); font-weight: 700; text-decoration: none; }
+.legal-card .back-home:hover { text-decoration: underline; }
+
+/* ---------- Footer ---------- */
+.site-footer {
+  border-top: 1px solid var(--divider);
+  padding: 1.5rem 1rem;
+  text-align: center;
+  font-size: 0.75rem;
+  color: rgba(214, 195, 177, 0.6);
+}
+.site-footer a { margin-left: 1rem; text-decoration: underline; }
+.site-footer a:hover { color: var(--white); }
+
+/* ==========================================================
+   Larger screens
+   ========================================================== */
+@media (min-width: 640px) {
+  .topbar          { font-size: 0.875rem; }
+  .container       { padding-top: 5rem; padding-bottom: 5rem; }
+  .container--hero { padding: 3.5rem 1rem 5rem; }
+  .logo            { height: 6rem; }
+  .logo--sm        { height: 5rem; }
+  .logo--xs        { height: 4rem; }
+  .headline        { font-size: 2.25rem; }
+  .lead            { font-size: 1.125rem; }
+  .lead--small     { font-size: 1rem; }
+  .eyebrow         { font-size: 0.875rem; }
+  .section-title   { font-size: 1.875rem; }
+  .section-title--big { font-size: 2.25rem; }
+  .btn             { font-size: 1.25rem; }
+  .cards           { grid-template-columns: repeat(2, 1fr); }
+  .legal-card      { padding: 2rem; }
+}
+
+@media (min-width: 768px) {
+  .headline        { font-size: 3rem; }
+  .headline--page  { font-size: 2.25rem; }
+  .steps           { grid-template-columns: repeat(3, 1fr); }
+  .split           { grid-template-columns: repeat(2, 1fr); }
+}

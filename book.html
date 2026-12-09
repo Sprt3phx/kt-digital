@@ -4,69 +4,53 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Book Your Audit | KT Digital</title>
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
-  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
-  <link rel="manifest" href="site.webmanifest" />
   <meta name="theme-color" content="#0F313A" />
   <meta property="og:title" content="Book Your Audit | KT Digital" />
   <meta property="og:description" content="Pick a time for your free 15-minute Operations Audit." />
   <meta property="og:url" content="https://ktdigital-hq.netlify.app/book.html" />
   <meta property="og:image" content="https://ktdigital-hq.netlify.app/images/social-share.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="brand.js"></script>
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="bg-lagoon text-white font-sans antialiased min-h-screen flex flex-col justify-between">
+<body>
 
-  <!-- Top Step Bar -->
-  <div class="bg-seafoam text-white text-center text-xs sm:text-sm font-bold tracking-widest uppercase py-2.5 px-4">
-    Final Step: Schedule Your 1-on-1 Operations Audit
-  </div>
+  <div class="topbar">Final Step: Schedule Your 1-on-1 Operations Audit</div>
 
-  <!-- Main Content -->
-  <main class="max-w-4xl mx-auto px-4 py-10 text-center flex-grow w-full">
-
-    <!-- Logo -->
-    <a href="index.html">
-      <img src="logo.png" alt="KT Digital" class="h-16 sm:h-20 mx-auto mb-5" />
-    </a>
-
-    <!-- Headline -->
-    <h1 class="text-2xl sm:text-4xl font-extrabold leading-tight mb-3">
-      Step 2: Grab Your <span class="text-seafoam">15-Minute Operations Audit</span> Below
-    </h1>
-
-    <!-- Sub-headline -->
-    <p class="text-sand text-sm sm:text-base max-w-2xl mx-auto mb-8">
-      Pick a time that works for you. On this quick call, we’ll look at your current listing workflow and see if our done-for-you listing marketing is the right fit for your business.
-      <span class="block mt-2 text-white/90 font-semibold">(Note: We only onboard 5 agents per market.)</span>
-    </p>
-
-    <!-- Calendar Container -->
-    <div class="bg-white rounded-xl overflow-hidden shadow-2xl max-w-3xl mx-auto border-2 border-seafoam/40">
-      <iframe
-        src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ314pNlhBPXaC_KsKOhQcDgSFDezlykq6r3aI6INIvIuG49Fj6fRv2ct9s4s7MT6T1BUSRnSOCg?gv=true"
-        title="Book your 15-minute Operations Audit"
-        style="border: 0"
-        width="100%"
-        height="650"
-        frameborder="0">
-      </iframe>
-    </div>
-
-    <div class="mt-6">
-      <a href="index.html" class="text-sm text-sand hover:text-white underline">
-        &larr; Back to the video briefing
+  <main>
+    <section class="container container--hero">
+      <a href="index.html">
+        <img src="logo.png" alt="KT Digital" class="logo logo--sm" />
       </a>
-    </div>
 
+      <h1 class="headline headline--page">
+        Step 2: Grab Your <span class="accent">15-Minute Operations Audit</span> Below
+      </h1>
+
+      <p class="lead lead--small">
+        Pick a time that works for you. On this quick call, we&rsquo;ll look at your current listing workflow and see if our done-for-you listing marketing is the right fit for your business.
+        <span class="lead__note">(Note: We only onboard 5 agents per market.)</span>
+      </p>
+
+      <div class="calendar">
+        <iframe
+          src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ314pNlhBPXaC_KsKOhQcDgSFDezlykq6r3aI6INIvIuG49Fj6fRv2ct9s4s7MT6T1BUSRnSOCg?gv=true"
+          title="Book your 15-minute Operations Audit">
+        </iframe>
+      </div>
+
+      <div class="back">
+        <a href="index.html">&larr; Back to the video briefing</a>
+      </div>
+    </section>
   </main>
 
-  <!-- Minimal Footer -->
-  <footer class="border-t border-sand/20 py-6 text-center text-xs text-sand/60 space-x-4">
+  <footer class="site-footer">
     <span>&copy; 2026 KT Digital. All Rights Reserved.</span>
-    <a href="legal.html" class="underline hover:text-white">Privacy &amp; Terms</a>
+    <a href="legal.html">Privacy &amp; Terms</a>
   </footer>
 
 </body>
