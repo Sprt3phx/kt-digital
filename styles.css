@@ -132,8 +132,8 @@ a { color: inherit; }
   padding: 5rem 0 7rem;
   /* Photo goes in images/hero.jpg — the gradient shows until it's added */
   background:
-    linear-gradient(100deg, rgba(15, 49, 58, 0.9) 0%, rgba(15, 49, 58, 0.65) 45%, rgba(15, 49, 58, 0.15) 100%),
-    url("images/hero.jpg") center / cover no-repeat,
+    linear-gradient(100deg, rgba(15, 49, 58, 0.9) 0%, rgba(15, 49, 58, 0.6) 45%, rgba(15, 49, 58, 0.05) 80%),
+    url("images/hero.jpg") 62% center / cover no-repeat,
     linear-gradient(135deg, var(--lagoon) 0%, #145a5e 55%, var(--seafoam) 100%);
   overflow: hidden;
 }
@@ -150,6 +150,18 @@ a { color: inherit; }
   letter-spacing: 0.12em;
   text-transform: uppercase;
   margin-bottom: 1.5rem;
+}
+.hero__badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+.hero__badges .hero__eyebrow { margin-bottom: 0; }
+.hero__eyebrow--live::before {
+  content: "";
+  display: inline-block;
+  width: 0.5rem; height: 0.5rem;
+  border-radius: 50%;
+  background: #4ADE80;
+  box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.3);
+  margin-right: 0.5rem;
+  vertical-align: middle;
 }
 .hero__title {
   font-family: var(--font-display);
@@ -402,9 +414,10 @@ a { color: inherit; }
 
 /* ---------- Final CTA ---------- */
 .final {
+  /* Photo: images/evenings.jpg (Maldives sunset) under a lagoon wash */
   background:
-    radial-gradient(circle at 85% 20%, rgba(23, 154, 139, 0.55), transparent 55%),
-    radial-gradient(circle at 10% 90%, rgba(127, 216, 204, 0.18), transparent 50%),
+    linear-gradient(rgba(15, 49, 58, 0.72), rgba(15, 49, 58, 0.82)),
+    url("images/evenings.jpg") center / cover no-repeat,
     var(--lagoon);
   color: var(--white);
   text-align: center;
