@@ -1,4 +1,4 @@
-// KT Digital — small interactive touches (tabs, time-back calculator, scroll reveal)
+// KT Digital: small interactive touches (before/after tabs, scroll reveal)
 
 // ---------- Before & After tabs ----------
 document.querySelectorAll('[data-tabs]').forEach(function (group) {
@@ -13,22 +13,6 @@ document.querySelectorAll('[data-tabs]').forEach(function (group) {
     });
   });
 });
-
-// ---------- Time-back calculator ----------
-var slider = document.getElementById('hours');
-if (slider) {
-  var fmt = function (n) { return Math.round(n).toLocaleString(); };
-  var update = function () {
-    var perWeek = Number(slider.value);
-    var perYear = perWeek * 50; // ~50 working weeks a year
-    document.getElementById('hours-value').textContent = perWeek;
-    document.getElementById('out-year').textContent = fmt(perYear);
-    document.getElementById('out-days').textContent = fmt(perYear / 8);
-    document.getElementById('out-weeks').textContent = fmt(perYear / 40);
-  };
-  slider.addEventListener('input', update);
-  update();
-}
 
 // ---------- Gentle reveal on scroll ----------
 document.documentElement.classList.add('js');
