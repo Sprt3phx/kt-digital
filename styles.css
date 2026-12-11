@@ -346,6 +346,7 @@ a { color: inherit; }
 /* ---------- About ---------- */
 .about { display: grid; gap: 1.75rem; justify-items: center; text-align: center; }
 .about .intro { margin: 0 auto; }
+.about .intro + .intro { margin-top: 1rem; }
 .about__monogram, .about__photo {
   width: 9rem; height: 9rem;
   border-radius: 50%;
