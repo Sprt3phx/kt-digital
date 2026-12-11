@@ -348,7 +348,7 @@ a { color: inherit; }
 .about .intro { margin: 0 auto; }
 .about .intro + .intro { margin-top: 1rem; }
 .about__monogram, .about__photo {
-  width: 9rem; height: 9rem;
+  width: 11rem; height: 11rem;
   border-radius: 50%;
   box-shadow: var(--shadow);
   border: 5px solid var(--white);
