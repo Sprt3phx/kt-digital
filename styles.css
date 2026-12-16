@@ -417,6 +417,8 @@ a { color: inherit; }
 .legal-card h1 { font-family: var(--font-display); color: var(--ink); font-size: 2rem; font-weight: 600; line-height: 1.15; }
 .legal-card .updated { color: var(--ink-soft); font-size: 0.9rem; margin-top: -0.5rem; }
 .legal-card h2 { color: var(--ink); font-size: 1.1rem; margin-bottom: 0.3rem; }
+.legal-card p + p { margin-top: 0.75rem; }
+.legal-card a { color: var(--seafoam); font-weight: 700; }
 
 /* ---------- Footer ---------- */
 .site-footer {

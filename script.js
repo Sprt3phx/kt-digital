@@ -27,3 +27,10 @@ if ('IntersectionObserver' in window) {
 } else {
   revealEls.forEach(function (el) { el.classList.add('is-visible'); });
 }
+
+// ---------- Meta Pixel: count clicks on any "Book a call" button ----------
+document.querySelectorAll('a[href$="book.html"]').forEach(function (link) {
+  link.addEventListener('click', function () {
+    if (window.fbq) fbq('trackCustom', 'BookCallClick', { button: link.textContent.trim() });
+  });
+});
